@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GT Shop | Tai khoan so</title>
+    <meta
+      name="description"
+      content="Trang gioi thieu cac goi tai khoan so, thong tin ngan hang va danh sach tai khoan dang ho tro."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="brand">
+          <span class="brand-mark">GT</span>
+          <div>
+            <p class="eyebrow">GT Shop</p>
+            <p class="brand-subtitle">Danh sach tai khoan so dang ho tro</p>
+          </div>
+        </div>
+        <nav class="site-nav">
+          <a href="#goi-hot">Goi hot</a>
+          <a href="#thanh-toan">Ngan hang</a>
+          <a href="#chi-tiet">Tat ca tai khoan</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="goi-hot">
+          <article class="hero-hot">
+            <span class="hero-badge">Cac goi tai khoan hot</span>
+            <h1>Cac goi tai khoan hot.</h1>
+            <div class="hero-stats">
+              <div class="metric">
+                <strong id="hero-count">10</strong>
+                <span>goi dang hien thi</span>
+              </div>
+              <div class="metric">
+                <strong>01</strong>
+                <span>tai khoan ngan hang</span>
+              </div>
+              <div class="metric">
+                <strong>27/03</strong>
+                <span>ngay cap nhat moi nhat</span>
+              </div>
+            </div>
+            <div class="hot-list" id="hero-hot-list" aria-label="Danh sach goi hot"></div>
+          </article>
+        </section>
+
+        <section class="section-grid">
+          <article class="bank-card" id="thanh-toan">
+            <p class="section-tag">Thong tin ngan hang</p>
+            <h2>Ngan hang cua toi</h2>
+            <div class="bank-qr-wrap">
+              <img
+                class="bank-qr"
+                src="https://img.vietqr.io/image/ICB-0982297208-compact2.png?amount=0&addInfo=GT%20Shop&accountName=PHAM%20QUANG%20MINH"
+                alt="QR thanh toan VietinBank cua Pham Quang Minh"
+              />
+            </div>
+            <div class="bank-summary">
+              <div>
+                <span>Chu tai khoan</span>
+                <strong>Pham Quang Minh</strong>
+              </div>
+              <div>
+                <span>Ngan hang</span>
+                <strong>Viettin Bank</strong>
+              </div>
+            </div>
+            <p class="bank-note">Quet ma QR de chuyen khoan nhanh cho shop.</p>
+          </article>
+
+          <article class="info-card contact-card">
+            <p class="section-tag">Lien he khac</p>
+            <h2>Kenh lien he cua shop.</h2>
+            <div class="contact-list">
+              <a
+                class="contact-link"
+                href="https://www.facebook.com/profile.php?id=61551908774374"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span>FB</span>
+                Facebook cua shop
+              </a>
+              <button class="contact-link" type="button" data-copy="0982297208" data-label="Zalo">
+                <span>Zalo</span>
+                0982297208
+              </button>
+              <button class="contact-link" type="button" data-copy="0982297208" data-label="Tele">
+                <span>Tele</span>
+                0982297208
+              </button>
+            </div>
+            <p class="contact-note" id="contact-copy-status">
+              Bam vao nut Zalo hoac Tele de copy thong tin lien he.
+            </p>
+          </article>
+        </section>
+
+        <section class="section-stack" id="chi-tiet">
+          <div class="section-heading">
+            <p class="section-tag">Tat ca tai khoan</p>
+            <h2>Danh sach day du cac goi dang ho tro.</h2>
+            <p>
+              Bam vao tung danh muc de mo rong bang gia va thong tin goi ben trong.
+              Khi bam o khung tren, trang se tu keo xuong va mo dung muc tuong ung.
+            </p>
+          </div>
+          <div class="accordion-list" id="accordion-list" aria-label="Tat ca tai khoan"></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>GT Shop demo layout - tam thoi theo kieu click de keo xuong danh sach.</p>
+      </footer>
+    </div>
+
+    <div class="toast" id="admin-toast" hidden>An them lan 2 de chuyen huong ve admin.</div>
+  </body>
+</html>
